@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="kk">
+  <head>
+    <meta charset="UTF-8" />
+    <!--
+      Content Security Policy (B1-8 шарасы).
+      script-src 'self' — inline-скрипттерге рұқсат жоқ: кіріктірілген және бөтен скрипттер орындалмайды.
+      connect-src — біздің сайт (public/ файлдары) және рұқсат етілген жалғыз API.
+      frame-ancestors мұнда ЖАЗЫЛМАЙДЫ: meta-тегте браузер оны елемейді (README-ді қараңыз).
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self' https://api.pwnedpasswords.com; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="PASSGUARD X — Data Breach Checker: құпиясөзді ашпай ағып кету базасы бойынша тексеру (k-anonymity)" />
+    <meta name="theme-color" content="#0b1220" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>PASSGUARD X — Проверка по утечкам (Data Breach Checker)</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Қосымша жұмыс істеуі үшін JavaScript қажет.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
