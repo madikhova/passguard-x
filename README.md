@@ -4,8 +4,8 @@
 **Трек:** 2 — киберқорғау тақырыбындағы жоба
 **Тақырып:** 5. «Проверка по утечкам» (Data Breach Checker) — құпиясөзді ашпай, оны ағып кету базасы бойынша тексеру (k-anonymity) + командалық кеңейту
 
-🔗 **Сайт:** https://OWNER.github.io/passguard-x/  ← `OWNER` орнына репозиторий иесінің логинін жазыңыз
-📦 **Репозиторий:** https://github.com/OWNER/passguard-x
+🔗 **Сайт:** https://madikhova.github.io/passguard-x/  ← `madikhova` орнына репозиторий иесінің логинін жазыңыз
+📦 **Репозиторий:** https://github.com/madikhova/passguard-x
 📚 **Дереккөз:** Have I Been Pwned — Pwned Passwords API (`https://api.pwnedpasswords.com/range/{префикс}`)
 
 ---
@@ -14,11 +14,9 @@
 
 | Қатысушы | Рөлі | Не істеді (тармақтар / PR) |
 |---|---|---|
-| Мадихова Аягөз | k-anonymity, контекст, «Құпиясөзді тексеру» беті | `feature/hash-and-api`, `feature/leak-context`, `feature/check-page` |
-| 2-қатысушы (аты-жөні) | Қаңқа мен дизайн, «Префикс бойынша іздеу», «Серверге не кетті», резервтік режим, кеш | `feature/router-layout`, `feature/range-lookup`, `feature/request-page`, `feature/fallback-mode`, `feature/memory-cache` |
-| 3-қатысушы (аты-жөні) | Беріктікті талдау, анықтама, қауіпсіздік шаралары, жариялау | `feature/strength`, `feature/learn-page`, `feature/security-hygiene`, `ci/pages` |
+| Мадихова Аягөз | Жобаның коды: баптау, k-anonymity ядросы, маршруттар мен макет, контекстер, бес бет, резервтік деректер, беріктікті талдау, B1 қауіпсіздігі, тесттер, CI | `chore/setup`, `feature/hash-and-api`, `feature/router-layout`, `feature/state-context`, `feature/check-page`, `feature/fallback-data`, `feature/range-and-request`, `feature/strength`, `feature/security-ci` |
+| Асия (AsiyaSyrym) | Код шолуы: барлық PR-ды қарап шығып, Approve берді | — |
 
-> Тармақтардың, коммиттердің және PR-лардың толық жоспары — [`docs/GIT-PLAN.md`](docs/GIT-PLAN.md).
 
 ## РК2-ден не көшірілді
 
