@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "kanon-api",
+      "title": "Хеш диапазондары API құжаттамасы (Have I Been Pwned — Pwned Passwords range API)",
+      "summary": "GET /range/{SHA-1-дің алғашқы 5 таңбасы} сұрауы, СУФФИКС:САН жауап форматы және Add-Padding тақырыбы сипатталған.",
+      "url": "https://haveibeenpwned.com/API/v3#SearchingPwnedPasswordsByRange"
+    },
+    {
+      "id": "range-44566",
+      "title": "Ашық диапазон мысалы: range/44566",
+      "summary": "API-дың шикі жауабы: 44566 префиксімен басталатын барлық хештердің суффикстері және олардың кездесу саны.",
+      "url": "https://api.pwnedpasswords.com/range/44566"
+    },
+    {
+      "id": "nist-800-63b",
+      "title": "NIST SP 800-63B: құпиясөздерге қойылатын талаптар",
+      "summary": "Жаңа құпиясөздерді әшкереленгендер тізімімен тексеруге және «күрделілік үшін күрделілік» талап етпеуге кеңес береді.",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html"
+    },
+    {
+      "id": "owasp-storage",
+      "title": "OWASP: Password Storage Cheat Sheet",
+      "summary": "Құпиясөздер неге SHA-1-мен емес, тұзы бар баяу хешпен (Argon2id, bcrypt, PBKDF2) сақталады.",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html"
+    },
+    {
+      "id": "mdn-subtle",
+      "title": "MDN: SubtleCrypto.digest()",
+      "summary": "Браузер SHA-1 мен SHA-256-ны қалай есептейді және бұл неге тек қауіпсіз контексте (https немесе localhost) жұмыс істейді.",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/digest"
+    },
+    {
+      "id": "mdn-csp",
+      "title": "MDN: Content Security Policy",
+      "summary": "script-src, connect-src директивалары және frame-ancestors неге тек HTTP-тақырыптан жұмыс істейді.",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP"
+    },
+    {
+      "id": "test-b1-javascript-url",
+      "title": "B1-2 шарасының тесті: деректердегі зиянды сілтеме",
+      "summary": "Мұнда JSON ішінде javascript:alert(1) жазылған. Қосымша хаттаманы ақ тізім (http, https) бойынша тексереді және мұндай сілтемені басылатын етпейді.",
+      "url": "javascript:alert(1)"
+    },
+    {
+      "id": "test-b1-data-url",
+      "title": "B1-2 шарасының тесті: data:-сілтеме",
+      "summary": "data:text/html,... да ақ тізімге кірмейді және бұғатталады.",
+      "url": "data:text/html,<script>alert(1)</script>"
+    }
+  ]
+}
