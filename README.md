@@ -4,7 +4,7 @@
 **Трек:** 2 — киберқорғау тақырыбындағы жоба
 **Тақырып:** 5. «Проверка по утечкам» (Data Breach Checker) — құпиясөзді ашпай, оны ағып кету базасы бойынша тексеру (k-anonymity) + командалық кеңейту
 
-🔗 **Сайт:** https://madikhova.github.io/passguard-x/
+🔗 **Сайт:** https://madikhova.github.io/passguard-x/ — GitHub Pages арқылы жарияланған
 📦 **Репозиторий:** https://github.com/madikhova/passguard-x
 📚 **Дереккөз:** Have I Been Pwned — Pwned Passwords API (`https://api.pwnedpasswords.com/range/{префикс}`)
 
