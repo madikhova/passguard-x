@@ -1,5 +1,11 @@
 {
   "items": [
+        {
+      "id": "hibp-passwords",
+      "title": "Have I Been Pwned: Pwned Passwords",
+      "summary": "Ағып кеткен құпиясөздер базасы туралы ресми бет: дереккөздер және k-anonymity арқылы тексеру.",
+      "url": "https://haveibeenpwned.com/Passwords"
+    },
     {
       "id": "kanon-api",
       "title": "Хеш диапазондары API құжаттамасы (Have I Been Pwned — Pwned Passwords range API)",
