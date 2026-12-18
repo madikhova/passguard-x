@@ -26,3 +26,7 @@ export function validatePassword(value) {
   }
   return { errors, warnings, ok: errors.length === 0 }
 }
+  if (/^(.)\1+$/.test(value)) {
+    warnings.push('Құпиясөз бір таңбаның қайталануынан тұрады: оны табу өте оңай.')
+  }
+  
