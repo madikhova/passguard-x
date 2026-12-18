@@ -24,5 +24,11 @@ export function validatePassword(value) {
   if (value.length < 6) {
     warnings.push('Құпиясөз 6 таңбадан қысқа: ағып кетулерде болмаса да, мұндайлар бірден табылады.')
   }
+  if (/^\d+$/.test(value)) {
+    warnings.push('Құпиясөз тек цифрдан тұрады: мұндай құпиясөздер бірінші болып іріктеледі.')
+  }
+  if (/^(.)\1+$/.test(value)) {
+    warnings.push('Құпиясөз бір таңбаның қайталануынан тұрады: оны табу өте оңай.')
+  }
   return { errors, warnings, ok: errors.length === 0 }
 }

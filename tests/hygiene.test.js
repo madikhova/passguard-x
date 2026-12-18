@@ -43,7 +43,6 @@ describe('B1-4/B1-5: localStorage', () => {
     expect(loadSettings(s).settings.mode).toBe('offline')
   })
 })
-
 describe('B1-9: форманы тексеру', () => {
   it('бос құпиясөз — қате', () => expect(validatePassword('').ok).toBe(false))
   it('тым ұзын — қате', () => expect(validatePassword('a'.repeat(300)).ok).toBe(false))
@@ -51,6 +50,16 @@ describe('B1-9: форманы тексеру', () => {
     const r = validatePassword(' secretpass')
     expect(r.ok).toBe(true)
     expect(r.warnings.length).toBeGreaterThan(0)
+  })
+  it('тек цифрдан тұратын құпиясөз — ескерту', () => {
+    const r = validatePassword('20072007')
+    expect(r.ok).toBe(true)
+    expect(r.warnings.some((w) => w.includes('цифр'))).toBe(true)
+  })
+  it('бір таңбаның қайталануы — ескерту', () => {
+    const r = validatePassword('aaaaaaaa')
+    expect(r.ok).toBe(true)
+    expect(r.warnings.some((w) => w.includes('қайталану'))).toBe(true)
   })
 })
 
