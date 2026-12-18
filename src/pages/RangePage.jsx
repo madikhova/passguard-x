@@ -21,6 +21,7 @@ const EXAMPLES = [
   { prefix: '5BAA6', note: 'мұнда «password»' },
   { prefix: '7C4A8', note: 'мұнда «123456»' },
   { prefix: '00000', note: 'ең алғашқысы' },
+  { prefix: 'FFFFF', note: 'ең соңғысы' },
 ]
 
 /**
