@@ -51,10 +51,15 @@ describe('B1-9: форманы тексеру', () => {
     expect(r.ok).toBe(true)
     expect(r.warnings.length).toBeGreaterThan(0)
   })
-    it('тек цифрдан тұратын құпиясөз — ескерту', () => {
+  it('тек цифрдан тұратын құпиясөз — ескерту', () => {
     const r = validatePassword('20072007')
     expect(r.ok).toBe(true)
     expect(r.warnings.some((w) => w.includes('цифр'))).toBe(true)
+  })
+  it('бір таңбаның қайталануы — ескерту', () => {
+    const r = validatePassword('aaaaaaaa')
+    expect(r.ok).toBe(true)
+    expect(r.warnings.some((w) => w.includes('қайталану'))).toBe(true)
   })
 })
 
